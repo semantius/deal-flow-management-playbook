@@ -5,8 +5,8 @@ Claude Code and your agent builds it for you: Deals, Companies, Contacts,
 Interactions, and more.
 
 See who in your network can open the next door, run every deal from first
-meeting to close, and keep your investor relationships warm in one place.
-Your agent builds it as a module on
+meeting to close, and keep your relationships with founders and bankers warm
+in one place. Your agent builds it as a module on
 [Semantius](https://www.semantius.com), the agent-first operational
 data platform (free tier, or self-host it and keep your data). No
 per-seat Deal Flow Management license, no vendor lock-in: the
