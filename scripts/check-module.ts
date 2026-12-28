@@ -20,7 +20,7 @@ import { spawnSync } from "node:child_process";
 
 const MODULE_NAME = "Deal Flow Management";
 const MODULE_SLUG = "deal-flow-management";
-const KEY_ENTITIES: string[] = ["Company","Deal","Contact","Interaction","Interaction Participant","Deal Referral","Deal Team Member","Tag","Deal Contact","Target List","Target List Entry","Fund","Investment","Diligence Item","Committee Decision","Offer","Company Financial Period","Deal Milestone","Non-Disclosure Agreement","Pipeline","Coverage Assignment"];
+const KEY_ENTITIES: string[] = ["Deals","Companies","Contacts","Interactions","Interaction Participants","Investment Decisions","Deal Team Members","Diligence Items","Offers","NDAs","Company Financials","Deal Contacts","Target List Companies","Target Lists","Diligence Template Items","Diligence Templates","Deal Co-Investors","Deal Updates","Fund Allocations","Funds","Coverage Assignments","Deal Scores","Scorecard Criteria","Diligence Findings","Advisor Engagements"];
 
 type Module = { id: number; module_name: string; module_slug: string };
 type Entity = {

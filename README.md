@@ -1,8 +1,8 @@
 # Deal Flow Management Playbook
 
 Free Deal Flow Management playbook skill: give it to Meta Muse, Grok Bot or
-Claude Code and your agent builds it for you: Company, Deal, Contact,
-Interaction, and more.
+Claude Code and your agent builds it for you: Deals, Companies, Contacts,
+Interactions, and more.
 
 See who in your network can open the next door, run every deal from first
 meeting to close, and keep your investor relationships warm in one place.
@@ -15,17 +15,17 @@ records, rules and permissions are yours.
 ## What you get
 
 A working Deal Flow Management module. The common setup includes Deal
-pipeline, Contact management, Meeting and call log, Deal source tracking,
-Deal teams, Tags for companies and deals, Contact roles on deals, Target
-lists, Deals by fund, Closed investments.
+pipeline, Contacts, Interactions, Investment decisions, Deal team, Due
+diligence, Offers, NDAs, Company financials, Deal contacts, Target lists.
 
-Common setup entities: Company, Deal, Contact, Interaction, Interaction
-Participant, Deal Referral, Deal Team Member, Tag, Deal Contact, Target
-List, Target List Entry, Fund, Investment.
+Common setup entities: Deals, Companies, Contacts, Interactions, Interaction
+Participants, Investment Decisions, Deal Team Members, Diligence Items,
+Offers, NDAs, Company Financials, Deal Contacts, Target List Companies,
+Target Lists.
 
-Also available in the questionnaire: Due diligence tracking, Investment
-committee decisions, Offers and term sheets, Company financials, Deal
-milestones, NDA tracking, Separate pipelines, Intermediary coverage.
+Also available in the questionnaire: Diligence templates, Co-investors, Deal
+updates, Fund allocations, Relationship coverage, Deal scoring, Diligence
+findings, Outside advisors.
 
 We recommend a short questionnaire first, so the setup fits your
 company. Or your agent can implement the common setup. If a module
